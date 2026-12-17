@@ -1,0 +1,14 @@
+# uFBT build output and generated editor configuration
+/dist/
+/.vscode/
+/.clang-format
+/.clangd
+/.cache/
+/.ufbt/
+compile_commands.json
+
+# Local host builds
+*.o
+*.elf
+*.fap
+/build/
